@@ -33,7 +33,7 @@
   <properties>
     <changelist>999999-SNAPSHOT</changelist>
     <gitHubRepo>jenkinsci/parameterized-trigger-plugin</gitHubRepo>
-    <jenkins.baseline>2.580</jenkins.baseline>
+    <jenkins.baseline>2.592</jenkins.baseline>
     <jenkins.version>2.597-rc39177.38e4b_94b_9752</jenkins.version>
     <spotbugs.effort>Max</spotbugs.effort>
     <spotbugs.threshold>Low</spotbugs.threshold>
